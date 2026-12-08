@@ -8,13 +8,16 @@
   <title>GameGuide360 | Gaming Reviews & Guides</title>
 
   <meta name="description"
-        content="Explore independent gaming reviews, app information, download guidance and account tutorials.">
+        content="Explore independent gaming reviews, app information, download guidance, fantasy cricket blogs and helpful gaming tutorials.">
 
   <link rel="canonical" href="https://gameguide360.com/">
   <link rel="stylesheet" href="/css/style.css">
 
   <style>
-    /* Mobile-Friendly Header */
+    * {
+      box-sizing: border-box;
+    }
+
     .site-header {
       display: flex;
       flex-direction: column;
@@ -23,7 +26,6 @@
       gap: 12px;
       width: 100%;
       padding: 16px 12px;
-      box-sizing: border-box;
       background: #ffffff;
       border-bottom: 3px solid #e60012;
     }
@@ -60,7 +62,6 @@
       width: 100%;
       text-align: center;
       padding: 6px 4px;
-      box-sizing: border-box;
     }
 
     .header-welcome .welcome-title {
@@ -100,7 +101,182 @@
       display: inline-block;
     }
 
+    /* Trending and Popular Sections */
+
+    .gg-two-sections {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+      max-width: 1150px;
+      margin: 35px auto;
+      padding: 0 12px;
+    }
+
+    .gg-list-box {
+      min-width: 0;
+      background: #ffffff;
+      border: 1px solid #f0cccc;
+      border-radius: 14px;
+      padding: 18px;
+      box-shadow: 0 4px 15px #0000000a;
+    }
+
+    .gg-list-box h2 {
+      margin: 0 0 16px;
+      padding: 12px;
+      background: #fff0f0;
+      border-left: 5px solid #e50914;
+      border-radius: 7px;
+      color: #b00000;
+      font-size: clamp(16px, 3vw, 23px);
+    }
+
+    .gg-list-box a {
+      display: block;
+      padding: 12px 10px;
+      margin-bottom: 9px;
+      border: 1px solid #f3dddd;
+      border-radius: 8px;
+      color: #a00000;
+      font-weight: 700;
+      font-size: 14px;
+      text-decoration: none;
+      overflow-wrap: anywhere;
+    }
+
+    .gg-list-box a:hover {
+      background: #e50914;
+      color: #ffffff;
+    }
+
+    /* Latest Blogs Section */
+
+    .gg-blog-section {
+      max-width: 1150px;
+      margin: 35px auto 45px;
+      padding: 0 12px;
+    }
+
+    .gg-blog-heading {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+
+    .gg-blog-heading h2 {
+      margin: 0;
+      padding: 12px 18px;
+      background: #fff0f0;
+      border-left: 5px solid #e50914;
+      border-radius: 8px;
+      color: #b00000;
+      font-size: 24px;
+    }
+
+    .gg-blog-heading a {
+      color: #b00000;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .gg-blog-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .gg-blog-card {
+      min-width: 0;
+      overflow: hidden;
+      background: #ffffff;
+      border: 1px solid #f0cccc;
+      border-radius: 14px;
+      box-shadow: 0 4px 15px #0000000a;
+    }
+
+    .gg-blog-banner {
+      min-height: 160px;
+      padding: 25px;
+      background: linear-gradient(135deg, #a80015, #e3263c);
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      font-size: 24px;
+      font-weight: 800;
+      line-height: 1.4;
+    }
+
+    .gg-blog-content {
+      padding: 20px;
+    }
+
+    .gg-blog-category {
+      display: inline-block;
+      padding: 5px 11px;
+      background: #fff0f0;
+      color: #b00000;
+      border-radius: 20px;
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .gg-blog-content h3 {
+      margin: 14px 0;
+      color: #b00000;
+      font-size: 21px;
+      line-height: 1.4;
+    }
+
+    .gg-blog-content p {
+      color: #333333;
+      font-size: 15px;
+      line-height: 1.7;
+    }
+
+    .gg-blog-button {
+      display: block;
+      margin-top: 18px;
+      padding: 13px 16px;
+      background: #e50914;
+      color: #ffffff;
+      text-align: center;
+      text-decoration: none;
+      font-weight: 700;
+      border-radius: 8px;
+    }
+
+    .gg-blog-button:hover {
+      background: #a80015;
+    }
+
+    .gg-blog-more {
+      text-align: center;
+      margin-top: 25px;
+    }
+
+    .gg-blog-more a {
+      display: inline-block;
+      padding: 13px 25px;
+      background: #e50914;
+      color: #ffffff;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 700;
+    }
+
     /* Mobile Layout */
+
+    @media (max-width: 850px) {
+      .gg-blog-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
     @media (max-width: 600px) {
       .site-header {
         padding: 12px 10px;
@@ -134,7 +310,42 @@
 
       .explore-after-posts .button {
         max-width: 100%;
-        box-sizing: border-box;
+      }
+
+      .gg-two-sections {
+        gap: 10px;
+        padding: 0 8px;
+      }
+
+      .gg-list-box {
+        padding: 9px;
+      }
+
+      .gg-list-box a {
+        padding: 10px 6px;
+        font-size: 12px;
+      }
+
+      .gg-blog-section {
+        padding: 0 10px;
+        margin: 25px auto;
+      }
+
+      .gg-blog-heading h2 {
+        font-size: 20px;
+      }
+
+      .gg-blog-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .gg-blog-banner {
+        min-height: 140px;
+        font-size: 22px;
+      }
+
+      .gg-blog-more a {
+        display: block;
       }
     }
   </style>
@@ -145,7 +356,6 @@
   <!-- Website Header -->
   <header class="site-header">
 
-    <!-- Gaming World Logo -->
     <a href="/" class="gaming-logo"
        aria-label="GameGuide360 Homepage">
       <img
@@ -155,29 +365,26 @@
         height="140">
     </a>
 
-    <!-- GameGuide360 Brand -->
     <a class="brand" href="/">
       ♛ GameGuide<span>360</span>
     </a>
 
-    <!-- Welcome Title -->
     <div class="header-welcome">
       <p class="welcome-title">
         Welcome to Gaming Journey
       </p>
     </div>
 
-    <!-- Navigation Menu -->
     <nav aria-label="Main navigation">
       <a href="/">Home</a>
       <a href="/games.html">All Games</a>
+      <a href="/blog.html">Blog</a>
       <a href="/about-us.html">About</a>
       <a href="/contact-us.html">Contact</a>
     </nav>
 
   </header>
 
-  <!-- Main Content -->
   <main>
 
     <!-- Hero Section -->
@@ -210,14 +417,12 @@
         </a>
       </div>
 
-      <!-- Search -->
       <input
         id="search"
         type="search"
         placeholder="Search games..."
         aria-label="Search games">
 
-      <!-- Game Cards loaded from posts.json -->
       <div
         id="cards"
         class="cards"
@@ -229,7 +434,6 @@
         will appear here.
       </p>
 
-      <!-- Explore All Games Below Posts -->
       <div class="explore-after-posts">
         <a class="button" href="/games.html">
           Explore All Games →
@@ -238,103 +442,102 @@
 
     </section>
 
-<style>
-.gg-two-sections {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 20px;
-  max-width: 1150px;
-  margin: 35px auto;
-  padding: 0 12px;
-}
+    <!-- Trending Apps and Popular Games -->
+    <section class="gg-two-sections">
 
-.gg-list-box {
-  min-width: 0;
-  background: #ffffff;
-  border: 1px solid #f0cccc;
-  border-radius: 14px;
-  padding: 18px;
-  box-shadow: 0 4px 15px #0000000a;
-}
+      <div class="gg-list-box">
+        <h2>Trending Apps</h2>
 
-.gg-list-box h2 {
-  margin: 0 0 16px;
-  padding: 12px;
-  background: #fff0f0;
-  border-left: 5px solid #e50914;
-  border-radius: 7px;
-  color: #b00000;
-  font-size: clamp(16px, 3vw, 23px);
-}
+        <a href="/posts/hero11-cricket.html">
+          Hero11 Cricket
+        </a>
 
-.gg-list-box a {
-  display: block;
-  padding: 12px 10px;
-  margin-bottom: 9px;
-  border: 1px solid #f3dddd;
-  border-radius: 8px;
-  color: #a00000;
-  font-weight: 700;
-  font-size: 14px;
-  text-decoration: none;
-  overflow-wrap: anywhere;
-}
+        <a href="/posts/dream77-game.html">
+          Dream77 Game
+        </a>
 
-.gg-list-box a:hover {
-  background: #e50914;
-  color: #ffffff;
-}
+        <a href="/posts/x89-game.html">
+          X89 Game
+        </a>
 
-@media (max-width: 600px) {
-  .gg-two-sections {
-    gap: 10px;
-    padding: 0 8px;
-  }
-  .gg-list-box {
-    padding: 9px;
-  }
-  .gg-list-box a {
-    padding: 10px 6px;
-    font-size: 12px;
-  }
-}
-</style>
+        <a href="/posts/clplay-game.html">
+          CLPLAY Game
+        </a>
 
-<section class="gg-two-sections">
+        <a href="/posts/mmy-game.html">
+          MMY Game
+        </a>
+      </div>
 
-  <!-- LEFT: TRENDING APPS -->
-  <div class="gg-list-box">
-    <h2>Trending Apps</h2>
+      <div class="gg-list-box">
+        <h2>Most Popular Games</h2>
 
-    <a href="/posts/hero11-cricket.html">
-      Hero11 Cricket
-    </a>
-    <a href="/posts/dream77-game.html">
-      Dream77 Game
-    </a>
-    <a href="/posts/x89-game.html">
-      X89 Game
-    </a>
-    <a href="/posts/clplay-game.html">
-      CLPLAY Game
-    </a>
-    <a href="/posts/mmy-game.html">
-      MMY Game
-    </a>
-  </div>
+        <a href="/posts/rs9.html">RS9</a>
+        <a href="/posts/goplay11.html">GoPlay11</a>
+        <a href="/posts/in7-game.html">IN7 Game</a>
+        <a href="/posts/rr9-game.html">RR9 Game</a>
+        <a href="/posts/max7-game.html">MAX7 Game</a>
+      </div>
 
-  <!-- RIGHT: MOST POPULAR GAMES -->
-  <div class="gg-list-box">
-    <h2>Most Popular Games</h2>
+    </section>
 
-    <a href="/posts/rs9.html">RS9</a>
-    <a href="/posts/goplay11.html">GoPlay11</a>
-    <a href="/posts/in7-game.html">IN7 Game</a>
-    <a href="/posts/rr9-game.html">RR9 Game</a>
-    <a href="/posts/max7-game.html">MAX7 Game</a>
-  </div>
+    <!-- Latest Blogs -->
+    <section class="gg-blog-section"
+             aria-labelledby="latest-blogs-title">
 
-</section>
+      <div class="gg-blog-heading">
+        <h2 id="latest-blogs-title">
+          Latest Gaming Blogs
+        </h2>
+
+        <a href="/blog.html">
+          View All Blogs →
+        </a>
+      </div>
+
+      <div class="gg-blog-grid">
+
+        <article class="gg-blog-card">
+
+          <div class="gg-blog-banner">
+            Fantasy Cricket Guide 2026
+          </div>
+
+          <div class="gg-blog-content">
+
+            <span class="gg-blog-category">
+              Fantasy Cricket
+            </span>
+
+            <h3>
+              Fantasy Cricket Guide 2026:
+              Rules, Team Selection &amp; Tips
+            </h3>
+
+            <p>
+              Learn how fantasy cricket works,
+              understand player selection,
+              scoring systems, gameplay rules
+              and helpful tips for beginners.
+            </p>
+
+            <a class="gg-blog-button"
+               href="/blog/fantasy-cricket-guide.html">
+              Read Full Article →
+            </a>
+
+          </div>
+        </article>
+
+      </div>
+
+      <div class="gg-blog-more">
+        <a href="/blog.html">
+          Explore All Blogs →
+        </a>
+      </div>
+
+    </section>
 
   </main>
 
@@ -354,18 +557,22 @@
       <div>
         <strong>Explore</strong>
         <a href="/games.html">All Games</a>
+        <a href="/blog.html">Gaming Blog</a>
         <a href="/about-us.html">About Us</a>
         <a href="/contact-us.html">Contact</a>
       </div>
 
       <div>
         <strong>Policies</strong>
+
         <a href="/privacy-policy.html">
           Privacy Policy
         </a>
+
         <a href="/disclaimer.html">
           Disclaimer
         </a>
+
         <a href="/responsible-gaming.html">
           Responsible Gaming
         </a>
