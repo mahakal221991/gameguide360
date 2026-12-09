@@ -1,14 +1,16 @@
 
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 
-<title>Gaming Blog & Fantasy Cricket Guides | GameGuide360</title>
-<meta name="description" content="Explore gaming blogs, fantasy cricket guides, beginner tutorials and helpful articles on GameGuide360. Discover clear, independent gaming information.">
-<meta name="robots" content="index, follow">
+<title>Gaming Blog & Android Game Guides | GameGuide360</title>
+
+<meta name="description" content="Read independent gaming blogs on Android APK safety, fantasy cricket, BGMI, Free Fire MAX, cricket games and mobile compatibility.">
+
 <link rel="canonical" href="https://gameguide360.com/blog.html">
+<link rel="stylesheet" href="/css/style.css">
 
 <style>
 * {
@@ -17,184 +19,161 @@
 
 body {
   margin: 0;
-  background: #f5f6f8;
-  font-family: Arial, sans-serif;
+  font-family: Arial, Helvetica, sans-serif;
   color: #222;
-  line-height: 1.7;
+  background: #fff;
+  line-height: 1.8;
 }
 
 header {
-  background: #b90016;
-  color: white;
+  border-bottom: 3px solid #e50914;
+  padding: 16px;
   text-align: center;
-  padding: 25px 15px;
 }
 
-header h2 {
-  margin: 0;
-  font-size: 28px;
+header strong {
+  font-size: 23px;
+  color: #b00012;
 }
 
 nav {
-  background: #191919;
-  padding: 13px 10px;
-  text-align: center;
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+a {
+  color: #b00012;
 }
 
 nav a {
-  display: inline-block;
-  color: white;
   text-decoration: none;
-  font-weight: bold;
-  margin: 5px 12px;
+  font-weight: 700;
 }
 
-nav a:hover {
-  color: #ff6673;
-}
-
-.container {
-  max-width: 1100px;
-  margin: 25px auto;
-  padding: 20px;
+.wrap {
+  max-width: 940px;
+  margin: auto;
+  padding: 18px;
 }
 
 .hero {
-  background: white;
-  border: 1px solid #eee;
-  border-radius: 12px;
-  padding: 25px;
-  text-align: center;
-  margin-bottom: 25px;
+  background: #fff3f3;
+  border: 1px solid #f0c9c9;
+  border-radius: 14px;
+  padding: 24px;
 }
 
 h1 {
-  color: #b90016;
-  font-size: 32px;
-  line-height: 1.4;
+  font-size: clamp(27px, 5vw, 39px);
+  line-height: 1.25;
+  color: #a80010;
 }
 
 h2 {
-  color: #b90016;
-}
-
-.blog-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 20px;
-}
-
-.blog-card {
-  background: white;
-  border: 1px solid #e6e6e6;
-  border-radius: 12px;
-  overflow: hidden;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
-}
-
-.blog-image {
-  background: linear-gradient(135deg, #a80015, #e3263c);
-  color: white;
-  min-height: 160px;
-  padding: 25px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  font-size: 24px;
-  font-weight: bold;
-}
-
-.blog-content {
-  padding: 20px;
-}
-
-.blog-content h3 {
-  margin: 0 0 12px;
-  color: #b90016;
-  font-size: 21px;
+  background: #fff0f0;
+  border-left: 5px solid #e50914;
+  border-radius: 7px;
+  padding: 10px 14px;
+  color: #ae0012;
+  margin-top: 34px;
   line-height: 1.4;
 }
 
-.blog-content p {
+h3 {
+  color: #b00012;
+}
+
+.tag {
+  font-size: 13px;
+  font-weight: 700;
+  color: #a80010;
+  text-transform: uppercase;
+  letter-spacing: .08em;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.card {
+  min-width: 0;
+  border: 1px solid #edcccc;
+  border-radius: 12px;
+  padding: 18px;
+  background: #fff;
+  box-shadow: 0 4px 14px #0000000b;
+}
+
+.card h2 {
+  background: none;
+  border: 0;
+  padding: 0;
+  margin: 12px 0;
+  font-size: 21px;
+}
+
+.card h2 a {
+  text-decoration: none;
+}
+
+.card p {
   font-size: 15px;
+  color: #444;
 }
 
-.category {
+.btn {
   display: inline-block;
-  background: #ffe4e7;
-  color: #a80015;
-  padding: 4px 10px;
-  border-radius: 20px;
-  font-size: 12px;
-  font-weight: bold;
-}
-
-.read-btn {
-  display: block;
-  background: #b90016;
+  background: #e50914;
   color: white;
   text-decoration: none;
-  padding: 12px;
-  text-align: center;
   border-radius: 7px;
-  font-weight: bold;
-  margin-top: 18px;
+  padding: 10px 17px;
+  font-weight: 700;
 }
 
-.read-btn:hover {
-  background: #890010;
-}
-
-.info-box {
-  background: white;
-  border-radius: 10px;
-  padding: 20px;
-  margin-top: 30px;
+.btn:hover {
+  background: #a80010;
 }
 
 footer {
-  background: #191919;
-  color: white;
+  background: #fff3f3;
+  border-top: 2px solid #e50914;
   text-align: center;
-  padding: 25px 15px;
-  margin-top: 35px;
+  padding: 22px;
 }
 
 footer a {
-  color: white;
-  display: inline-block;
-  margin: 5px 10px;
+  margin: 0 8px;
 }
 
-@media (max-width: 850px) {
-  .blog-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-}
-
-@media (max-width: 600px) {
-  .container {
-    width: 100%;
-    padding: 12px;
-    margin: 0;
-  }
-
-  .hero {
-    padding: 17px;
-  }
-
-  h1 {
-    font-size: 25px;
-  }
-
-  .blog-grid {
+@media(max-width:650px) {
+  .grid {
     grid-template-columns: 1fr;
   }
 
-  nav a {
-    margin: 5px 7px;
-    font-size: 14px;
+  .wrap {
+    padding: 12px;
+  }
+
+  .hero {
+    padding: 16px;
+  }
+
+  nav {
+    gap: 9px;
+  }
+
+  .card h2 {
+    font-size: 19px;
+  }
+
+  .btn {
+    display: block;
+    text-align: center;
   }
 }
 </style>
@@ -203,104 +182,197 @@ footer a {
 <body>
 
 <header>
-  <h2>GameGuide360</h2>
-  <p>Independent Gaming Information & Guides</p>
+  <a href="/" style="text-decoration:none">
+    <strong>♛ GameGuide360</strong>
+  </a>
+
+  <nav aria-label="Main navigation">
+    <a href="/">Home</a>
+    <a href="/games.html">All Games</a>
+    <a href="/blog.html">Blog</a>
+    <a href="/about-us.html">About</a>
+    <a href="/contact-us.html">Contact</a>
+  </nav>
 </header>
 
-<nav>
-  <a href="/">Home</a>
-  <a href="/games.html">All Games</a>
-  <a href="/blog.html">Blog</a>
-  <a href="/about-us.html">About</a>
-  <a href="/contact-us.html">Contact</a>
-</nav>
-
-<main class="container">
+<main class="wrap">
 
 <section class="hero">
-  <h1>Gaming Blog & Fantasy Cricket Guides</h1>
+  <h1>Gaming Blog & Android Game Guides</h1>
 
   <p>
-    Welcome to the GameGuide360 Blog.
-    Explore helpful gaming articles, fantasy cricket
-    tutorials, beginner guides, gameplay explanations
-    and responsible gaming information.
-  </p>
-
-  <p>
-    Our goal is to provide clear, independent
-    and easy-to-understand gaming information.
+    Explore original, independent guides to mobile
+    gaming, fantasy cricket, Android game reviews
+    and safer app downloads.
   </p>
 </section>
 
-<h2>Latest Blog Articles</h2>
+<h2>Latest Gaming Blogs</h2>
 
-<section class="blog-grid">
+<div class="grid">
 
-  <article class="blog-card">
-    <div class="blog-image">
-      Fantasy Cricket Guide 2026
-    </div>
+<!-- BLOG 1 -->
+<article class="card">
+  <span class="tag">Fantasy Cricket</span>
 
-    <div class="blog-content">
-      <span class="category">Fantasy Cricket</span>
-
-      <h3>
-        Fantasy Cricket Guide 2026:
-        Rules, Team Selection & Tips
-      </h3>
-
-      <p>
-        Learn how fantasy cricket works,
-        understand scoring systems,
-        explore player selection and
-        discover useful tips for beginners.
-      </p>
-
-      <a class="read-btn"
-         href="/blog/fantasy-cricket-guide.html">
-        Read Full Article
-      </a>
-    </div>
-  </article>
-
-</section>
-
-<section class="info-box">
-  <h2>What Can You Learn From Our Blogs?</h2>
+  <h2>
+    <a href="/blog/fantasy-cricket-guide.html">
+      Fantasy Cricket Guide 2026:
+      Rules, Team Selection & Tips
+    </a>
+  </h2>
 
   <p>
-    GameGuide360 publishes informational articles
-    about gaming topics, cricket-related guides,
-    mobile compatibility, game rules and
+    Learn fantasy cricket fundamentals,
+    player roles, scoring systems and
     responsible participation.
   </p>
 
-  <p>
-    Our content is intended for educational
-    purposes. We do not guarantee gaming
-    results or financial outcomes.
-  </p>
+  <a class="btn"
+     href="/blog/fantasy-cricket-guide.html">
+    Read Article →
+  </a>
+</article>
+
+<!-- BLOG 2 -->
+<article class="card">
+  <span class="tag">Gaming Review</span>
+
+  <h2>
+    <a href="/blog/sheru-bhai-game-review.html">
+      Sheru Bhai Life Simulator Game
+      Review and Download Guide
+    </a>
+  </h2>
 
   <p>
-    You can also explore our
-    <a href="/games.html">All Games</a>
-    section for additional reviews and guides.
+    Explore Sheru Bhai gameplay,
+    Android download checks,
+    device compatibility,
+    permissions and beginner guidance.
   </p>
-</section>
+
+  <a class="btn"
+     href="/blog/sheru-bhai-game-review.html">
+    Read Article →
+  </a>
+</article>
+
+<!-- BLOG 3 -->
+<article class="card">
+  <span class="tag">Cricket Games</span>
+
+  <h2>
+    <a href="/blog/best-cricket-games-android-2026.html">
+      Best Cricket Games for Android
+      in 2026: How to Choose
+    </a>
+  </h2>
+
+  <p>
+    Compare Android cricket game types,
+    offline play, controls, storage,
+    graphics and safety considerations.
+  </p>
+
+  <a class="btn"
+     href="/blog/best-cricket-games-android-2026.html">
+    Read Article →
+  </a>
+</article>
+
+<!-- BLOG 4 -->
+<article class="card">
+  <span class="tag">BGMI Guide</span>
+
+  <h2>
+    <a href="/blog/bgmi-android-compatibility-guide.html">
+      BGMI Android Compatibility Guide:
+      Requirements and Installation Fixes
+    </a>
+  </h2>
+
+  <p>
+    Learn how to check BGMI Android
+    compatibility, storage, updates,
+    installation errors and performance.
+  </p>
+
+  <a class="btn"
+     href="/blog/bgmi-android-compatibility-guide.html">
+    Read Article →
+  </a>
+</article>
+
+<!-- BLOG 5 -->
+<article class="card">
+  <span class="tag">Free Fire MAX</span>
+
+  <h2>
+    <a href="/blog/free-fire-max-low-end-phone-guide.html">
+      Free Fire MAX Low-End Phone Guide:
+      Performance and Settings
+    </a>
+  </h2>
+
+  <p>
+    Explore Free Fire MAX settings
+    for lower-end Android phones,
+    storage checks, overheating
+    prevention and troubleshooting.
+  </p>
+
+  <a class="btn"
+     href="/blog/free-fire-max-low-end-phone-guide.html">
+    Read Article →
+  </a>
+</article>
+
+<!-- BLOG 6 -->
+<article class="card">
+  <span class="tag">APK Installation</span>
+
+  <h2>
+    <a href="/blog/android-gaming-apk-installation-problems.html">
+      Android Gaming APK Not Installing?
+      Common Causes and Safe Fixes
+    </a>
+  </h2>
+
+  <p>
+    Troubleshoot Android gaming APK
+    installation problems with checks
+    for storage, compatibility,
+    corrupted downloads and permissions.
+  </p>
+
+  <a class="btn"
+     href="/blog/android-gaming-apk-installation-problems.html">
+    Read Article →
+  </a>
+</article>
+
+</div>
 
 </main>
 
 <footer>
-  <p>© 2026 GameGuide360. All Rights Reserved.</p>
+  <p>
+    © 2026 GameGuide360 –
+    Independent Gaming Guides
+  </p>
 
-  <a href="/">Home</a>
-  <a href="/games.html">All Games</a>
-  <a href="/about-us.html">About Us</a>
-  <a href="/contact-us.html">Contact</a>
-  <a href="/privacy-policy.html">Privacy Policy</a>
-  <a href="/disclaimer.html">Disclaimer</a>
-  <a href="/responsible-gaming.html">Responsible Gaming</a>
+  <a href="/privacy-policy.html">
+    Privacy Policy
+  </a>
+
+  <a href="/disclaimer.html">
+    Disclaimer
+  </a>
+
+  <a href="/responsible-gaming.html">
+    Responsible Gaming
+  </a>
 </footer>
 
 </body>
